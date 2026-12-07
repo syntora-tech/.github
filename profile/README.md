@@ -40,6 +40,7 @@ Small, production-grade examples of how we work – tests, CI and a README that 
 
 - **[token-sale-sc](https://github.com/syntora-tech/token-sale-sc)** – two-tier token sale contract with Merkle whitelist, coupons, multi-token payments and cross-chain sync.
 - **[mission-console-case](https://github.com/syntora-tech/mission-console-case)** – case study: an IDE that runs AI coding agents in parallel, with one Inbox for human decisions.
+- **[team-assist](https://github.com/syntora-tech/team-assist)** – Telegram assistant for internal team communication: LLM topic routing, commitments turned into reminders, digests. NestJS, Postgres, Claude.
 
 
 ---
