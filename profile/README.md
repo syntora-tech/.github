@@ -4,7 +4,7 @@
 
 **Web3 and fintech engineering team from Ukraine. We advise, architect, build and secure smart contracts, backends and dApps – end to end or embedded in your team.**
 
-[Website](https://www.syntora.tech/) · [Clutch](https://clutch.co/profile/syntoratech) · [LinkedIn](https://www.linkedin.com/company/syntora-tech)
+[Website](https://www.syntora.tech/) · [Clutch](https://clutch.co/profile/syntoratech) · [LinkedIn](https://www.linkedin.com/company/syntora-tech) · [X](https://x.com/Syntora_Tech) · [contact@syntora.tech](mailto:contact@syntora.tech)
 
 </div>
 
@@ -40,10 +40,10 @@ Small, production-grade examples of how we work – tests, CI and a README that 
 
 - **[ledger-reconciliation-reference](https://github.com/syntora-tech/ledger-reconciliation-reference)** – payout backend with a double-entry ledger, idempotent API, provider timeouts handled as `unknown`, statement reconciliation and an audit trail. Invariants enforced in PostgreSQL.
 - **[solana-transaction-flow-reference](https://github.com/syntora-tech/solana-transaction-flow-reference)** – full path of a Solana Token-2022 transfer: backend-prepared unsigned transaction, simulation, wallet-side checks and local signing, rebroadcast, blockhash expiry and a retry that never pays twice. Real devnet transactions.
+- **[token-sale-sc](https://github.com/syntora-tech/token-sale-sc)** – two-tier token sale contract with Merkle whitelist, coupons, multi-token payments and cross-chain sync.
 - **[confidential-payouts-reference](https://github.com/syntora-tech/confidential-payouts-reference)** – confidential contractor payouts on Solana Privacy Rings: amounts encrypted on-chain, one receipt per payment that an accountant can verify against the chain without seeing anything else. Real devnet transactions.
 - **[privacy-rings-exposure-check](https://github.com/syntora-tech/privacy-rings-exposure-check)** – shows which "private" Solana Privacy Rings transfer amounts anyone can still infer from public deposits and withdrawals, with a fix for each leak. Public data only, real devnet scenario.
 - **[private-payments-mcp](https://github.com/syntora-tech/private-payments-mcp)** – MCP server that lets an AI agent pay invoices privately on Solana Privacy Rings: payee allowlist and spending caps outside the model, human approval above a limit, a verifiable receipt per payment. Real devnet session.
-- **[token-sale-sc](https://github.com/syntora-tech/token-sale-sc)** – two-tier token sale contract with Merkle whitelist, coupons, multi-token payments and cross-chain sync.
 - **[mission-console-case](https://github.com/syntora-tech/mission-console-case)** – case study: an IDE that runs AI coding agents in parallel, with one Inbox for human decisions.
 - **[team-assist](https://github.com/syntora-tech/team-assist)** – Telegram assistant for internal team communication: LLM topic routing, commitments turned into reminders, digests. NestJS, Postgres, Claude.
 
@@ -52,6 +52,6 @@ Small, production-grade examples of how we work – tests, CI and a README that 
 
 <div align="center">
 
-Have a Web3 or fintech product to build, review or scale? → [syntora.tech](https://www.syntora.tech/)
+Have a Web3 or fintech product to build, review or scale? → [syntora.tech](https://www.syntora.tech/) · [contact@syntora.tech](mailto:contact@syntora.tech)
 
 </div>
