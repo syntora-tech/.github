@@ -1,0 +1,51 @@
+<div align="center">
+
+# SyntoraTech
+
+**Web3 and fintech engineering team from Ukraine. We advise, architect, build and secure smart contracts, backends and dApps – end to end or embedded in your team.**
+
+[Website](https://www.syntora.tech/) · [Clutch](https://clutch.co/profile/syntoratech) · [LinkedIn](https://www.linkedin.com/company/syntora-tech)
+
+</div>
+
+---
+
+### What we do
+
+| Area | What it looks like in practice |
+|---|---|
+| **Consulting & architecture** | Technical due diligence, system design and ADRs for DeFi, fintech, DAO, NFT and cross-chain products |
+| **Security** | Smart contract reviews, threat modeling, secure key and wallet flows, invariant and fuzz testing |
+| **Smart contracts** | ERC-20/721/1155, staking, vesting, token sales – Foundry tests, fuzzing, gas reports |
+| **DeFi & fintech** | Lending, DEX integrations, tokenized assets, payments, ledgers with double-entry accounting |
+| **Wallets & dApps** | Wallet connection, signing flows, account abstraction, React/Next.js frontends |
+| **Backend & indexing** | NestJS/TypeScript services, PostgreSQL, The Graph subgraphs, on-chain analytics |
+| **Trading & automation** | Strategy and copy-trading bots, keepers, cross-chain flows |
+| **AI in products** | LLM agents and MCP tools wired into real business systems |
+
+**Stack:** Solidity · EVM · Solana · TypeScript · NestJS · React / Next.js · PostgreSQL · The Graph
+
+### How we work
+
+- **Consulting** – architecture, audits of existing systems, technical roadmaps.
+- **Outsource** – fixed-price or T&M delivery, from architecture to mainnet.
+- **Outstaff** – senior engineers embedded in your team and process.
+- **For agencies** – white-label delivery capacity for your Web3 and fintech clients.
+
+Security is part of every engagement, not an add-on. Async-friendly, with full overlap with EU working hours.
+
+### Start here
+
+Small, production-grade examples of how we work – tests, CI and a README that explains the problem each one solves:
+
+- **[token-sale-sc](https://github.com/syntora-tech/token-sale-sc)** – two-tier token sale contract with Merkle whitelist, coupons, multi-token payments and cross-chain sync.
+- **[mission-console-case](https://github.com/syntora-tech/mission-console-case)** – case study: an IDE that runs AI coding agents in parallel, with one Inbox for human decisions.
+
+
+---
+
+<div align="center">
+
+Have a Web3 or fintech product to build, review or scale? → [syntora.tech](https://www.syntora.tech/)
+
+</div>
